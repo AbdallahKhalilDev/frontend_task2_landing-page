@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KhalilCode | Software Development Studio</title>
+  <meta name="description" content="KhalilCode builds websites, mobile apps and custom software for growing businesses." />
+
+  <!--Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="index.js" defer></script>
+
+</head>
+<body>
+
+  <!-- navbar -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-code"></i> Khalil<span>Code</span>
+      </a>
+
+      <!-- menu button only visible on small devices -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="btn btn-small">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>We turn your ideas into <span>great software</span></h1>
+          <p>
+            KhalilCode is a software studio that builds websites, mobile apps and
+            custom business systems, from the first sketch to launch day.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn">Start Your Project</a>
+            <a href="#features" class="btn btn-outline">Our Services</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/logo.svg" alt="Illustration of a laptop showing code" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">What We Do</h2>
+        <p class="section-subtitle">Everything you need to take your business online.</p>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Web Development</h3>
+            <p>Modern, responsive websites that load fast and look great on every screen.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3>Mobile Apps</h3>
+            <p>Android and iOS apps with a clean, simple experience your users will enjoy.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-gears"></i></div>
+            <h3>Custom Software</h3>
+            <p>Tools built around how your team works: dashboards, booking systems and more.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section class="section section-alt" id="about">
+      <div class="container about-inner">
+        <div class="about-stats">
+          <div class="stat"><strong>50+</strong><span>Projects delivered</span></div>
+          <div class="stat"><strong>30+</strong><span>Happy clients</span></div>
+          <div class="stat"><strong>5</strong><span>Years of experience</span></div>
+          <div class="stat"><strong>24/7</strong><span>Support</span></div>
+        </div>
+
+        <div class="about-text">
+          <h2 class="section-title left">About KhalilCode</h2>
+          <p>
+            We are a small team of developers and designers who love building useful products.
+            We work closely with every client, keep things simple, and deliver on time.
+          </p>
+          <p>
+            Whether you are a startup with a new idea or a company that needs to modernize,
+            we help you choose the right technology and build it the right way.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- testimonials-->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle"> </p>  <!-- empty just for the margin bottom in css-->
+
+        <div class="testimonials-grid">
+          <figure class="testimonial">
+            <blockquote>"They rebuilt our online store in six weeks and sales went up right away."</blockquote>
+            <figcaption>
+              <img src="https://placehold.co/80x80/6c5ce7/ffffff?text=SA" alt="" />
+              <div><strong>Sara Ahmad</strong><span>Store Owner</span></div>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial">
+            <blockquote>"Clear communication, clean code and a great final product. Highly recommended."</blockquote>
+            <figcaption>
+              <img src="https://placehold.co/80x80/00b894/ffffff?text=OM" alt="" />
+              <div><strong>Omar Masri</strong><span>Startup Founder</span></div>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial">
+            <blockquote>"Our booking app is simple to use and our customers love it."</blockquote>
+            <figcaption>
+              <img src="https://placehold.co/80x80/e17055/ffffff?text=LN" alt="" />
+              <div><strong>Lina Nasser</strong><span>Clinic Manager</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-info">
+          <h2 class="section-title left">Let's Talk</h2>
+          <p>Tell us about your project and we'll get back to you within one business day.</p>
+          <ul>
+            <li><i class="fa-solid fa-envelope"></i> abdallahkhalil.dev@gmail.com</li>
+            <li><i class="fa-solid fa-phone"></i> +970 59 000 0000</li>
+            <li><i class="fa-solid fa-location-dot"></i> Gaza, Palestine</li>
+          </ul>
+        </div>
+
+        <!-- the form has novalidate so that we run the checks from the index.js file instead of the browser -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" />
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+            <small class="error" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project"></textarea>
+            <small class="error" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="btn btn-full">Send Message</button>
+          <p class="form-success" id="formSuccess"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="logo logo-light"><i class="fa-solid fa-code"></i> Khalil<span>Code</span></a>
+        <p>Building simple, reliable software for growing businesses.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#features">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="https://github.com/abdallahkhalildev" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/abdallah-khalil-a7a462424/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- The year is filled in by Javascript -->
+    <p class="copyright">&copy; <span id="year"></span> KhalilCode. All rights reserved.</p>
+  </footer>
+
+  <!-- The extra javascript interaction: back to top button only shown after scrolling down -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+</body>
+</html>

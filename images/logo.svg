@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Laptop showing code" xmlns:c2pa="http://c2pa.org/manifest">
+  <!-- background blob -->
+  <circle cx="250" cy="170" r="150" fill="#e6efff"/>
+  <!-- laptop screen -->
+  <rect x="100" y="70" width="290" height="185" rx="14" fill="#2d2a4a"/>
+  <rect x="114" y="84" width="262" height="157" rx="6" fill="#1e1b33"/>
+  <!-- code lines -->
+  <rect x="130" y="102" width="70" height="9" rx="4" fill="#7fb3ff"/>
+  <rect x="208" y="102" width="50" height="9" rx="4" fill="#55efc4"/>
+  <rect x="146" y="124" width="110" height="9" rx="4" fill="#fd79a8"/>
+  <rect x="146" y="146" width="80" height="9" rx="4" fill="#ffeaa7"/>
+  <rect x="234" y="146" width="60" height="9" rx="4" fill="#7fb3ff"/>
+  <rect x="162" y="168" width="120" height="9" rx="4" fill="#55efc4"/>
+  <rect x="146" y="190" width="70" height="9" rx="4" fill="#fd79a8"/>
+  <rect x="130" y="212" width="40" height="9" rx="4" fill="#7fb3ff"/>
+  <!-- laptop base -->
+  <path d="M70 262 H420 L400 284 H90 Z" fill="#0048f1"/>
+  <rect x="215" y="262" width="60" height="6" rx="3" fill="#0039c0"/>
+  <!-- floating badges -->
+  <rect x="40" y="110" width="70" height="44" rx="10" fill="#ffffff" stroke="#d6e6ff"/>
+  <text x="75" y="139" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle" fill="#0048f1">&lt;/&gt;</text>
+  <circle cx="400" cy="70" r="26" fill="#ffffff" stroke="#d6e6ff"/>
+  <path d="M389 70 l8 8 l15 -16" stroke="#00b894" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
