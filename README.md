@@ -4,4 +4,6 @@
 
 A responsive landing page for a software development studio, built with HTML, CSS and JavaScript as part of Code Center FrontEnd training.
 
-**Live site:** https://abdallahkhalil.dev.github.io/frontend_task2_landing-page/
+**Live site:** https://abdallahkhalildev.github.io/frontend_task2_landing-page/
+
+**Screenshots are in the project folders**
